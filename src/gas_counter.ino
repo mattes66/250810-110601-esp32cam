@@ -3,10 +3,8 @@
  * 
  * Matthias Schnell
  * 
- * gas_cam_v1, 11.02.2020     # Ersterstellung auf Basis wasserzaehler v3
- * gas_cam_v2, 21.02.2020     # Sendet Rate und hourly count
- * gas_cam_v3, 23.02.2020     # Korrektur Hourly count, Rate "0" nach definierter Zeit, 
- *                              Vorbereitung Weiterzählen bei jedem Puls
+ * gas_counter v0, 10.08.2025   initial version for platformIO
+ 
  * --------------------------------------------------------------------------------------------------------
  * Software resources
  * 
